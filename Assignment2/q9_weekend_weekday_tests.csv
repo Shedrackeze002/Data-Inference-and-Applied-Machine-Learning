@@ -1,0 +1,5 @@
+Series,Weekday mean (MW),Weekend mean (MW),WD - WE (MW),Hedges g,p-value (4 dp),Significant @0.05,Significant @0.0125*,t-stat,n_weekday,n_weekend
+IE Demand,3933.7,3599.1,334.6,0.588,0.0000,Yes,Yes,55.528,25152,9984
+NI Demand,856.5,734.8,121.7,0.612,0.0000,Yes,Yes,58.047,25152,9984
+IE Solar,75.4,74.2,1.2,0.009,0.4218,No,No,0.803,25152,9984
+NI Solar,11.7,11.9,-0.1,-0.007,0.5811,No,No,-0.552,25152,9984
